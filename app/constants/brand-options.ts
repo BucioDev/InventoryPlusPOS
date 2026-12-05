@@ -111,6 +111,7 @@ export const BRAND_OPTIONS = [
     "ITALIKA TRN 175",
     "ITALIKA VITALIA 125",
     "ITALIKA Vitalia 150",
+    "ITALIKA VORTX-200",
     "ITALIKA Vort-X 250",
     "ITALIKA Vort-X 300",
     "ITALIKA Vort-X 300R",
